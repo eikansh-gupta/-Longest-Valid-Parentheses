@@ -1,0 +1,73 @@
+
+# Longest Valid Parentheses
+
+## Problem Statement
+
+Given a string containing only '(' and ')',
+find the length of the longest valid
+(well-formed) parentheses substring.
+
+## Examples
+
+### Example 1
+Input: s = "(()"
+Output: 2
+
+Explanation: The longest valid substring is "()".
+
+### Example 2
+Input: s = ")()())"
+Output: 4
+
+Explanation: The longest valid substring is "()()".
+
+### Example 3
+Input: s = ""
+Output: 0
+
+## Approach: Stack
+
+This problem is solved using a Stack data structure.
+
+1. Initialize a stack and push -1 as the base index.
+2. Traverse the string from left to right.
+3. If the current character is '(',
+   push its index into the stack.
+4. If the current character is ')',
+   pop the top element.
+5. If the stack becomes empty, push the current index.
+6. Otherwise, calculate the valid substring length
+   using the current index minus the top index.
+7. Update the maximum length.
+
+## Java Implementation
+
+The solution is implemented in Java.
+
+## Complexity Analysis
+
+- Time Complexity: O(n)
+- Space Complexity: O(n)
+
+Where n is the length of the input string.
+
+## How to Run
+
+1. Install Java JDK.
+2. Compile the Java file:
+
+   javac LongestValidParentheses.java
+
+3. Execute the program:
+
+   java LongestValidParentheses
+
+## Expected Output
+
+2
+4
+0
+
+## Language
+
+Java
